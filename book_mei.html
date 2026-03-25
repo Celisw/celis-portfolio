@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leaf Journey Book Viewer</title>
+<meta name="description" content="Leaf Journey picture-book viewer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="book_mei.css">
+</head>
+<body>
+  <main class="book-demo">
+    <section class="book-stage">
+      <header class="book-head">
+        <p class="eyebrow">Picture Book Viewer</p>
+        <h1>Leaf Journey</h1>
+        <p>
+          這是《Leaf Journey》的 14 頁試閱版。
+          可用左右按鈕翻頁，也可以直接點目前頁面往下一頁閱讀。
+        </p>
+      </header>
+
+      <div class="book-viewer">
+        <button class="page-button prev" id="bookPrev" aria-label="Previous page">‹</button>
+        <div class="book-frame">
+          <div class="page-stack" id="pageStack"></div>
+        </div>
+        <button class="page-button next" id="bookNext" aria-label="Next page">›</button>
+      </div>
+
+      <div class="book-toolbar">
+        <div class="book-meta">
+          <p class="eyebrow">Current Page</p>
+          <strong id="bookPageLabel">1 / 14</strong>
+        </div>
+        <div class="book-actions">
+          <button class="ghost-button" id="bookReset">回到第一頁</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="book_mei.js"></script>
+</body>
+</html>
